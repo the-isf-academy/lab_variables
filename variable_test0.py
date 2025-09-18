@@ -1,5 +1,9 @@
 # variable_tests0.py
 
-name = "YOUR NAME"
+name = "Yeji"
 print("Hello")
+print(name)
+
+name = "Emma"
+print("HELLO")
 print(name)
